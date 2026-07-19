@@ -1,11 +1,5 @@
-# Newsportal
+# newsportal
 
-Portal berita web — projek latihan pembangunan web menggunakan HTML, CSS dan JavaScript.
+Portal berita web — projek latihan pembangunan HTML, CSS dan JavaScript.
 
-## Stack
-- HTML
-- CSS
-- JavaScript
-
-## Oleh
-Mohamad Nurakmal Ab Rasid | ICT Administrator, BPSM Kuala Lumpur
+> **Status: Diarkibkan (Julai 2026)** — projek latihan awal, tidak diselenggara lagi.
